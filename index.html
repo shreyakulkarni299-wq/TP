@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ritesh ♡</title>
+<style>
+:root{--blue:#dceaf4;--blue2:#bfd6e7;--ink:#425466;--muted:#8294a4;--cream:#fffaf2;--paper:#fffefa;--line:#e9e4da}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{width:100%;min-width:0}
+body{margin:0;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:linear-gradient(135deg,#edf5fa 0%,#f8f7f1 48%,#e7f0f6 100%);min-height:100vh;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;border-radius:50%;pointer-events:none;z-index:0;filter:blur(2px)}
+body:before{width:360px;height:360px;left:-170px;top:8%;background:radial-gradient(circle,#d4e7f4 0%,transparent 70%);opacity:.85}
+body:after{width:420px;height:420px;right:-190px;bottom:-120px;background:radial-gradient(circle,#f4e9d9 0%,transparent 70%);opacity:.8}
+.screen{position:relative;z-index:1;width:100%;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:42px 24px;margin:0 auto}
+.hero-card{width:min(720px,100%);min-height:590px;border:1px solid rgba(255,255,255,.9);border-radius:34px;background:rgba(255,255,255,.56);box-shadow:0 24px 80px rgba(83,111,133,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:64px 38px;position:relative;overflow:hidden;backdrop-filter:blur(8px)}
+.hero-card:before{content:"";position:absolute;inset:13px;border:1px solid rgba(172,197,215,.38);border-radius:25px;pointer-events:none}
+.eyebrow{font:11px/1.4 Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#8ba2b5;margin-bottom:28px}
+h1{font-size:clamp(48px,7vw,76px);font-weight:400;letter-spacing:-2px;margin:0 0 18px;color:#526e84}
+.hero-sub{font-size:20px;line-height:1.65;color:#8293a0;margin:0 auto 46px;max-width:440px}
+.envelope-wrap{height:124px;width:164px;position:relative;margin-bottom:38px;filter:drop-shadow(0 10px 16px rgba(87,118,143,.15))}
+.envelope{position:absolute;bottom:0;left:0;width:164px;height:106px;background:#d6e6f0;border-radius:8px;overflow:visible}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(140deg,transparent 49%,#c1d7e7 50%) left/50% 100% no-repeat,linear-gradient(220deg,transparent 49%,#c8dcea 50%) right/50% 100% no-repeat;z-index:2}
+.envelope:after{content:"";position:absolute;left:0;right:0;bottom:0;margin:auto;border-left:82px solid transparent;border-right:82px solid transparent;border-bottom:57px solid #e5eff5;z-index:3}
+.flap{position:absolute;top:0;left:0;width:0;height:0;border-left:82px solid transparent;border-right:82px solid transparent;border-top:66px solid #bcd3e4;transform-origin:top;z-index:4;transition:transform .8s ease}
+.seal{position:absolute;left:50%;top:54px;transform:translate(-50%,-50%);z-index:5;color:#fff;font-size:23px}
+.primary-btn{border:0;border-radius:999px;padding:15px 30px;background:#9fbdd2;color:#fff;font:13px Arial,sans-serif;letter-spacing:1.4px;box-shadow:0 8px 22px rgba(100,139,167,.22);cursor:pointer;transition:.25s}
+.primary-btn:hover{transform:translateY(-2px);background:#88abc4}
+.tiny-note{font:11px Arial,sans-serif;letter-spacing:1px;color:#a1adb6;margin-top:22px}
+.heart{position:absolute;color:#b4cddd;opacity:.6;font-size:17px;animation:float 7s ease-in-out infinite}
+.heart.a{top:16%;left:17%}.heart.b{top:25%;right:14%;animation-delay:1.5s}.heart.c{bottom:17%;left:23%;animation-delay:3s}.heart.d{bottom:21%;right:20%;animation-delay:2s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+#letterScreen{display:none;align-items:flex-start;justify-content:center;padding:clamp(30px,6vw,65px) 18px 64px;width:100%}
+.letter-shell{display:block;width:100%;max-width:760px;min-width:0;margin:0 auto}
+.letter-top{text-align:center;margin-bottom:28px}
+.kicker{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#91a8b8;margin-bottom:12px}
+.letter-top h2{font-size:clamp(30px,5.5vw,42px);font-weight:400;margin:0;color:#58738a;line-height:1.2}
+.letter-top p{font-size:15px;color:#91a0aa;margin:12px 0 0}
+.paper{display:block;width:100%;max-width:100%;min-width:0;background:var(--paper);border:1px solid #eee9df;border-radius:20px;padding:clamp(30px,6vw,58px) clamp(22px,7vw,72px) 42px;box-shadow:0 22px 65px rgba(70,99,122,.12);position:relative}
+.paper:before{content:"";position:absolute;inset:12px;border:1px solid #f1eee7;border-radius:12px;pointer-events:none}
+.paper-content{position:relative;z-index:1;width:100%;max-width:100%;font-size:17px;line-height:1.85;color:#596775;white-space:pre-wrap;overflow-wrap:anywhere}
+.paper-content p{margin:0 0 17px}
+.paper-content .signoff{margin-top:26px;color:#7392a9}
+.paper-footer{display:flex;align-items:center;justify-content:center;gap:13px;margin-top:34px;color:#9aabb7;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.paper-footer:before,.paper-footer:after{content:"";width:48px;height:1px;background:#dce6ec}
+.back-link{display:block;margin:24px auto 0;background:none;border:0;color:#839cac;font:12px Arial,sans-serif;letter-spacing:1.5px;cursor:pointer}
+@media(max-width:650px){
+ .screen{padding:24px 14px}
+ .hero-card{width:100%;min-height:560px;padding:48px 22px}
+ .hero-sub{font-size:17px}
+ #letterScreen{padding:30px 14px 48px;align-items:flex-start}
+ .letter-shell{width:100%;max-width:100%;margin:0 auto}
+ .letter-top{width:100%;margin:0 auto 22px;padding:0 4px}
+ .kicker{font-size:10px;letter-spacing:3px}
+ .letter-top h2{font-size:clamp(29px,8vw,36px);white-space:normal}
+ .letter-top p{font-size:14px}
+ .paper{width:100%;padding:34px 24px 30px;border-radius:18px}
+ .paper:before{inset:8px}
+ .paper-content{font-size:16px;line-height:1.8}
+ .paper-footer{font-size:10px;letter-spacing:1.5px}
+}
+@media(max-width:380px){
+ #letterScreen{padding-left:10px;padding-right:10px}
+ .paper{padding-left:20px;padding-right:20px}
+ .paper-content{font-size:15.5px}
+}
+</style>
+</head>
+<body>
+<section class="screen" id="homeScreen">
+ <div class="hero-card">
+  <span class="heart a">♡</span><span class="heart b">✦</span><span class="heart c">♡</span><span class="heart d">✧</span>
+  <div class="eyebrow">A little something, just for you</div>
+  <h1>For Ritesh <span style="color:#9dbdd2">♡</span></h1>
+  <p class="hero-sub">Some things are better written than spoken.</p>
+  <div class="envelope-wrap"><div class="envelope"><div class="flap"></div><div class="seal">♡</div></div></div>
+  <button class="primary-btn" onclick="openLetter()">OPEN YOUR LETTER&nbsp; ↗</button>
+  <div class="tiny-note">made with a little extra love</div>
+ </div>
+</section>
+<section class="screen" id="letterScreen">
+ <div class="letter-shell">
+  <div class="letter-top"><div class="kicker">A note from me to you</div><h2>A Letter for You <span style="color:#a7c3d5">♡</span></h2><p>Read it whenever you feel like it.</p></div>
+  <article class="paper"><div class="paper-content" id="letterContent"></div><div class="paper-footer">always your bestfriend</div></article>
+  <button class="back-link" onclick="goHome()">← BACK TO THE BEGINNING</button>
+ </div>
+</section>
+<script>
+const letter = `Hellooo 💗,
+
+Uk mi kharach khup happy ahe he aikun ki tu khup chhan abhyas kartoy. Asach mast abhyas kar ani chhan marks gheee!
+
+Uk , mi 5 books order kelay ata te pan vachnar ahe. Like, avlay mala reading. College pan suru hotay yaar ata Monday pasun. Khara jau vatena yaar mala. Like syllabus baghitla mi, danger ahe yaar. Hope so karen mi nit sagla. Hmmm... bas, ata he bolna.
+
+Ata jara yede sarkha bolnar ahe mi ani tula ofc aikava lagnar ahe bcz youu don't have any other option.
+
+Uk, mi tula sarkha Mismatched baddal sangat aste bcz yaar kharach te special ahe. Like tytla song "Ishq Hai 🫠" te maza fav ahe ani forever rahnar. Like, asa ek divas jat nahi mi te gana aikat nahi.
+
+Ani I don't know if u know pan te gana tu snap takla hota mi tevha pasun aikyle ani te maza fav zhalay.
+
+Ani tula vatel evdha kay ahe tya song madhe, but mi jevha pan te song aikte mala tuzi athvan yete. Like, tyat ek line ahe, "Tumse mile toh kuch ghaunguni see hone lagi hain sardiyann..✨" Like tu bhetlay pasun mazi life change zhalay.
+
+Yaar, eka divas tuzyashivay na bolta nahi rahu shakat mi, he vegle Goshta ahe, ata
+Rahu sakte  bcz tula pan abhyasavar focus karaycha ahe ani mala pan. UK tyat ajun ek line ahe "Tu dikhe ya na dikhe, teri khushbuu khu ba khu...✨"
+Like, apla bolna hou de ya na hou de, aplyatla bond nahi badalnar and maza tuzyavaracha prem kadhi kami nahi honar.🫶🏻💗
+ 
+Br bass ata maza vede pan khup bolay yedya, sarkha mi manavar nako gheu, aikun sodun de.
+
+Karan mi yedich ahe. 😂
+Anii haaa ata please kashycha guilt nko varun gheuuu..
+
+Mala tula ase gift dyla avdta ani mi denar okayyyyy 😁✨
+
+Okayyy byeee! Love youu - bestfriend.`;
+function renderLetter(){document.getElementById('letterContent').textContent=letter;}
+function openLetter(){renderLetter();document.getElementById('homeScreen').style.display='none';document.getElementById('letterScreen').style.display='flex';window.scrollTo(0,0)}
+function goHome(){document.getElementById('letterScreen').style.display='none';document.getElementById('homeScreen').style.display='flex';window.scrollTo(0,0)}
+</script>
+</body>
+</html>
+
